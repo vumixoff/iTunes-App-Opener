@@ -21,8 +21,10 @@
 • При использовании прокси-режима проверьте корректность настроек прокси               
 • Программа не требует прав администратора для базовой работы                                
 
-<img width="799" height="531" alt="{D95947E0-3CB2-40D1-9910-243DFA20A20D}" src="https://github.com/user-attachments/assets/e1b13f96-76f9-424b-9122-daa0ccbdd33f" />
-<img width="796" height="520" alt="{D72DA10C-91C1-46D3-8FD7-2A5D16892CFC}" src="https://github.com/user-attachments/assets/ea1d9590-1587-4f78-b727-e515a5e2bedf" />
-<img width="800" height="524" alt="{6DD1C324-4012-4DF4-BD83-A01D31877AEF}" src="https://github.com/user-attachments/assets/00f9629b-ee8d-4d70-b182-8d04afb64334" />
-<img width="797" height="528" alt="{5897D8D2-59B1-4667-A4D9-2CE2AB38E3B1}" src="https://github.com/user-attachments/assets/03a4f7e3-f0f9-472f-8e6b-1dd965f23dc1" />
+
+<img width="1199" height="628" alt="{0918389D-7F4F-4C70-A8E3-7E71B4745AFD}" src="https://github.com/user-attachments/assets/bae2484f-d392-41ff-9ff1-3e8c193900e6" />
+<img width="1199" height="621" alt="{0B306D10-40ED-4899-A90D-CBDD2F5E2A02}" src="https://github.com/user-attachments/assets/2ceeea5a-4626-4b1a-bffd-1ec20f5b49c3" />
+<img width="1193" height="623" alt="{0658DB98-5CF3-42A4-8BDD-3B66E1B7EBB2}" src="https://github.com/user-attachments/assets/f12a9f30-23e5-44d3-ba2e-396534feca44" />
+<img width="1201" height="626" alt="{4C28927A-A38C-49F4-A5CD-379F75DEAF7E}" src="https://github.com/user-attachments/assets/c75528a8-38a9-41a8-91b1-4a051179eaab" />
+
 
